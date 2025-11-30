@@ -1,0 +1,122 @@
+body{
+
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'jost' , sans-serif;
+    background: linear-gradient(to bottom, #070c29, #372b63, #27243e);
+}
+.main{
+    width: 350px;
+    height: 500px;
+    background: blure;
+    overflow: hidden;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMH5cC8yY0NFlfmHi2VjCzO-E5KDUkyphqPg&s) no-repeat center / cover;
+    border-radius: 10px;
+    border: 2px solid rgb(44, 44, 93);
+    box-shadow: 5px 20px 50px;
+    color: black;
+}
+#chk{
+    display: none;
+}
+.singup{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-bottom: 2px solid blue;
+    
+
+}
+.singup:hover{
+    transform: scale(1);
+    transition: transform .5s;
+}
+
+label{
+    color: #fff;
+    font-size: 2.3em;
+    justify-content: center;
+    display: flex;
+    margin: 60px;
+    font-weight: bold;
+    cursor: pointer;
+    
+}
+
+input{
+    width: 60%;
+    height: 20px;
+    justify-content: center;
+    display: flex;
+    font-weight: bold;
+    margin: 20px auto;
+    padding: 10px;
+    border: none;
+    outline: none;
+    color: #372b63;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.5); 
+    padding-bottom: 30px;
+    text-decoration-line: 30px;
+    transform: scale(1);
+    transition: .1s ease zoom out;
+}
+button{
+    width: 60%;
+    height: 40px;
+    margin: 10px auto;
+    justify-content: center;
+    display: block;
+    color: white;
+    background: #573b8a;
+    font-size: 1em;
+    font-weight: bold;
+    margin top: 20px;
+    outline:none;
+    border:none
+    border-radius: 20px;
+    transition: .2s ease-in;
+    cursor: pointer;
+    border-radius:30px;
+    outline:none;
+}
+button:hover{
+    background: #b68fff;
+}
+input:hover{
+    background: #b68fff;
+    transform: scale(1);
+    transition: .1s ease zoom out;
+}
+.login{
+    position:relative;
+    width: 100%;
+    height: 50px;
+    border-bottom: 2px solid red;
+    margin: 30px 0;
+}
+.login label{
+    color: #573b8a;
+    transform: scale(.6);
+}
+#chk:checked ~ .login{
+    transform: scale(-500px);
+}
+#chk:checked ~ .login label{
+    transform: scale(1);
+}
+#chk:checked ~ .singup label{
+    transform: scale(.6);
+}
+header{
+    background: #302b63;
+    font-size: larger;
+    padding-top: -200px;
+}
+
+
+
